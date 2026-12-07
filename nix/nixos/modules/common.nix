@@ -52,6 +52,10 @@ in
   };
 
   programs = {
+    fuse = {
+      enable = true;
+      userAllowOther = true;
+    };
     nix-ld.enable = true;
     fish.enable = true;
   };
