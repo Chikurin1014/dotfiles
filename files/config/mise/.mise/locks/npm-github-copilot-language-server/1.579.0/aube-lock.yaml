@@ -1,0 +1,217 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      '@github/copilot-language-server':
+        specifier: 1.579.0
+        version: 1.579.0
+
+packages:
+
+  '@github/copilot-darwin-arm64@1.0.117':
+    resolution: {integrity: sha512-lGmBYo1kShv8vgNTyF+RJ40Bbeqbw4pnb5gZcV9N8emfNe7mfJpLxMrPxftorHoNjVDTaIFdjaXvlFZBbdYiVg==}
+    cpu: [arm64]
+    os: [darwin]
+    hasBin: true
+
+  '@github/copilot-darwin-x64@1.0.117':
+    resolution: {integrity: sha512-tp9ZNxNBna713uwc1oypzc3AhtPI2HHB3bd4h3wkd6x5kZKG+3jkn1ByO5r01NP29Po0w7eA01XqvINTxYPOcA==}
+    cpu: [x64]
+    os: [darwin]
+    hasBin: true
+
+  '@github/copilot-language-server-darwin-arm64@1.579.0':
+    resolution: {integrity: sha512-ywWms6Oa+NrhR0Uz8ZeEQJI4VeTNysbXrUSmOKSGhLNHkIMqNQ7cQGaPoJT6wIkcqhOzLAAr5nbrQzR9LIZ4Tg==}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@github/copilot-language-server-darwin-x64@1.579.0':
+    resolution: {integrity: sha512-FhQQjClEJ+kBqiIbXsP7EafSw4X6b/RIsej+Srziq5R5ATL5S2t3KX7/G3+bD4JcklbBI6wsywA5GboTRVfcqg==}
+    cpu: [x64]
+    os: [darwin]
+
+  '@github/copilot-language-server-linux-arm64@1.579.0':
+    resolution: {integrity: sha512-Bj4ZuGvXyTZj7Fh1/h+oWTa2f4o9reweMfzrQKspGjUOKvBdE93S6oYTri3Pzo1DoKNNC19p6YhhRtKAOP/M1g==}
+    cpu: [arm64]
+    os: [linux]
+
+  '@github/copilot-language-server-linux-x64@1.579.0':
+    resolution: {integrity: sha512-ZUtz93lYPDytIUNiDA/sa/zteZ3nu2g2stV+f8aIEOR9ykqOB5dGDrNTZyQVgDqCFS/1bk0Zcm6mdmuSEBxW8w==}
+    cpu: [x64]
+    os: [linux]
+
+  '@github/copilot-language-server-win32-arm64@1.579.0':
+    resolution: {integrity: sha512-q6S7xBOXZdbXCSr7howg+Cn/2ZZf9cwHQ6z0aCmOa6GXl5Zv5mR/RVoW96L/NpWZX2YwfmEoLDylWMX3eoU+Iw==}
+    cpu: [arm64]
+    os: [win32]
+
+  '@github/copilot-language-server-win32-x64@1.579.0':
+    resolution: {integrity: sha512-Djg77myhUOAcfXIRnkN0T/aMFtlibZQX0vGb8ZL61++ph3Vosg5lV7nhYG1fOGVy6ZvMfulD8tNNiGRluOjVfg==}
+    cpu: [x64]
+    os: [win32]
+
+  '@github/copilot-language-server@1.579.0':
+    resolution: {integrity: sha512-Ynga7Na+N3PQzZUgVF02UYtsoOidsiT5ZpbT9Y/1SowDLUU3GeEam5tQwDta6vfOYMBRVcesWVw2UCmyv+itFA==}
+    hasBin: true
+
+  '@github/copilot-linux-arm64@1.0.117':
+    resolution: {integrity: sha512-LvIfnFTJFVcwN6jwxwWh7Z5rxwYBwfjamKe+q6/Ho8xQubgWLDDSXyzLWnN1n8nssUs1xfOmaTSnVZvrytsOsg==}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+    hasBin: true
+
+  '@github/copilot-linux-x64@1.0.117':
+    resolution: {integrity: sha512-Q6BeoEK6HMqWjKgeA1npVrGT4CCZeECRR2e1ifbSXNu0lZK+V+vUeFYisx+hJjXzH2GtNr2dy9OsP8ktq9vBsA==}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+    hasBin: true
+
+  '@github/copilot-win32-arm64@1.0.117':
+    resolution: {integrity: sha512-V+D8DSecffvghvt36foYCt/f4Q78LsVo3yr6jYYrRmBEbFRIlAeDqeUQWBe5b7U4HiYXnrj2tj2LYwghRantKA==}
+    cpu: [arm64]
+    os: [win32]
+    hasBin: true
+
+  '@github/copilot-win32-x64@1.0.117':
+    resolution: {integrity: sha512-Dimmc/wXwYQw9L6kt31lefZXcUCT9wPB8gePz2+jVt4IDP8qdVoLpo5FPzExEZR0Is69hiaTezPZmhjj758D3w==}
+    cpu: [x64]
+    os: [win32]
+    hasBin: true
+
+  '@microsoft/copilot-sdk-darwin-arm64@2.0.8':
+    resolution: {integrity: sha512-+F1XOGPKUPbGQDVgel9Dx1vzHMC3Y5g4XPv/qLM0Xb+WJcNTeoC/LnCvzkE26Bd2jDQwyP9LTkqFx+sXlJqEIQ==}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@microsoft/copilot-sdk-darwin-x64@2.0.8':
+    resolution: {integrity: sha512-NaMdpPTEikOJ2dLnuudqyyO+ebcMztFbHRHSvhgUOfed96IF1JZXeHFSPr1QOa2FZ3eGQHAKABKy5bka5CrDlw==}
+    cpu: [x64]
+    os: [darwin]
+
+  '@microsoft/copilot-sdk-linux-arm64@2.0.8':
+    resolution: {integrity: sha512-EN5dGfNfCu2nmPyAD4Paip1F5+xLUCdv9EKqab5AL09/nnMQdhtfc5zrf0VbikCpjsO8dMjpH7MuhilWdNpTdg==}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@microsoft/copilot-sdk-linux-x64@2.0.8':
+    resolution: {integrity: sha512-3U1x8GtDAPhioLD5EXYI2MMaC7uPB1mmlfU2MMpb9N7NqhqZkEV6a4aGFBF+yvT1oDOq8PrhfKhCAmPI+dux/g==}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@microsoft/copilot-sdk-win32-arm64@2.0.8':
+    resolution: {integrity: sha512-7JUEpuWVQFs3Dfb9YxktxJJD8vEwybBKc3Qts+DxpBO26K8EUGJz0hxm3A+HTJ6UygadjUOVTN2dBJWM4TEJWw==}
+    cpu: [arm64]
+    os: [win32]
+
+  '@microsoft/copilot-sdk-win32-x64@2.0.8':
+    resolution: {integrity: sha512-C9m/YBG3CqY+zB1CgtsXTJcQdY53V2yAzrxWWe2Pn2RbYqZZPCbQ3QD1tHa6s5P52sURUHGXO7YOR7XYfDWMsg==}
+    cpu: [x64]
+    os: [win32]
+
+  vscode-jsonrpc@10.0.2:
+    resolution: {integrity: sha512-U6K7wa1t8jTZf7eoHJLKSNdHE0oi9r/+/4TSXWPSLQ2FSQVMYLR5TvzQHrYjwW/lLjq0eTm+pi8vWz4jSV7o4w==}
+    engines: {node: '>=14.17.0'}
+
+  vscode-languageserver-protocol@3.18.7:
+    resolution: {integrity: sha512-5oItSZDTTehe0zXzwJCFUMso6RfUb2FWVTFfQxAesV3nTbkY1hjW3O6q8872M9TACEXFcALaU5xU37sGudYI8g==}
+
+  vscode-languageserver-types@3.18.6:
+    resolution: {integrity: sha512-DEDtik4YupS+nOg4JxqJ2H5ec/m4tTD9a5mGcBVGYkQKZQo1AIF3ZToiP8+A0kUzyhyqX5dMnPDEnhtmzts7GA==}
+
+snapshots:
+
+  '@github/copilot-darwin-arm64@1.0.117':
+    optional: true
+
+  '@github/copilot-darwin-x64@1.0.117':
+    optional: true
+
+  '@github/copilot-language-server-darwin-arm64@1.579.0':
+    optional: true
+
+  '@github/copilot-language-server-darwin-x64@1.579.0':
+    optional: true
+
+  '@github/copilot-language-server-linux-arm64@1.579.0':
+    optional: true
+
+  '@github/copilot-language-server-linux-x64@1.579.0':
+    optional: true
+
+  '@github/copilot-language-server-win32-arm64@1.579.0':
+    optional: true
+
+  '@github/copilot-language-server-win32-x64@1.579.0':
+    optional: true
+
+  '@github/copilot-language-server@1.579.0':
+    dependencies:
+      vscode-languageserver-protocol: 3.18.7
+    optionalDependencies:
+      '@github/copilot-darwin-arm64': 1.0.117
+      '@github/copilot-darwin-x64': 1.0.117
+      '@github/copilot-language-server-darwin-arm64': 1.579.0
+      '@github/copilot-language-server-darwin-x64': 1.579.0
+      '@github/copilot-language-server-linux-arm64': 1.579.0
+      '@github/copilot-language-server-linux-x64': 1.579.0
+      '@github/copilot-language-server-win32-arm64': 1.579.0
+      '@github/copilot-language-server-win32-x64': 1.579.0
+      '@github/copilot-linux-arm64': 1.0.117
+      '@github/copilot-linux-x64': 1.0.117
+      '@github/copilot-win32-arm64': 1.0.117
+      '@github/copilot-win32-x64': 1.0.117
+      '@microsoft/copilot-sdk-darwin-arm64': 2.0.8
+      '@microsoft/copilot-sdk-darwin-x64': 2.0.8
+      '@microsoft/copilot-sdk-linux-arm64': 2.0.8
+      '@microsoft/copilot-sdk-linux-x64': 2.0.8
+      '@microsoft/copilot-sdk-win32-arm64': 2.0.8
+      '@microsoft/copilot-sdk-win32-x64': 2.0.8
+
+  '@github/copilot-linux-arm64@1.0.117':
+    optional: true
+
+  '@github/copilot-linux-x64@1.0.117':
+    optional: true
+
+  '@github/copilot-win32-arm64@1.0.117':
+    optional: true
+
+  '@github/copilot-win32-x64@1.0.117':
+    optional: true
+
+  '@microsoft/copilot-sdk-darwin-arm64@2.0.8':
+    optional: true
+
+  '@microsoft/copilot-sdk-darwin-x64@2.0.8':
+    optional: true
+
+  '@microsoft/copilot-sdk-linux-arm64@2.0.8':
+    optional: true
+
+  '@microsoft/copilot-sdk-linux-x64@2.0.8':
+    optional: true
+
+  '@microsoft/copilot-sdk-win32-arm64@2.0.8':
+    optional: true
+
+  '@microsoft/copilot-sdk-win32-x64@2.0.8':
+    optional: true
+
+  vscode-jsonrpc@10.0.2: {}
+
+  vscode-languageserver-protocol@3.18.7:
+    dependencies:
+      vscode-jsonrpc: 10.0.2
+      vscode-languageserver-types: 3.18.6
+
+  vscode-languageserver-types@3.18.6: {}
