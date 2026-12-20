@@ -17,7 +17,6 @@
         { "Name": "nu", "Source": "main" },
         { "Name": "openssl", "Source": "main" },
         { "Name": "sudo", "Source": "main" },
-        { "Name": "vcredist2022", "Source": "extras" },
         { "Name": "vcxsrv", "Source": "extras" },
         { "Name": "wezterm", "Source": "extras" },
         { "Name": "which", "Source": "main" }
